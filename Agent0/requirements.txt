@@ -32,7 +32,7 @@ compressed-tensors==0.11.0
 contourpy==1.3.2
 cupy-cuda12x==13.4.1
 cycler==0.12.1
-datasets==5.0.1
+datasets==5.2.0
 defusedxml==0.7.1
 depyf==0.19.0
 dill==0.3.8
@@ -48,13 +48,13 @@ fastapi==0.115.12
 fastapi-cli==0.0.7
 fastjsonschema==2.21.2
 fastrlock==0.8.3
-filelock==4.2.1
+filelock==4.3.2
 fire==0.7.1
 Flask==3.1.3
 Flask==3.1.3
 fonttools==4.60.2
 frozenlist==1.7.0
-fsspec==2026.6.0
+fsspec==2026.9.0
 gguf==0.17.0
 gitdb==4.0.12
 GitPython==3.2.1
@@ -100,7 +100,7 @@ mdurl==0.1.2
 mistral_common==1.8.5
 mistune==3.3.4
 mpmath==1.3.0
-msgpack==1.2.3
+msgpack==1.2.4
 msgspec==0.19.0
 multidict==6.4.4
 multiprocess==0.70.16
@@ -188,8 +188,8 @@ pytz==2025.2
 PyYAML==6.0.2
 pyzmq==26.4.0
 qwen-vl-utils==0.0.14
-ray==2.58.0
-ray==2.54.0
+ray==2.56.0
+ray==2.56.0
 referencing==0.36.2
 regex==2024.11.6
 requests==2.33.0
@@ -204,7 +204,7 @@ scipy==1.15.3
 sentencepiece==0.2.1
 sentry-sdk==2.29.1
 setproctitle==1.3.6
-setuptools==84.1.0
+setuptools==84.2.1
 shellingham==1.5.4
 smart-open==7.1.0
 smmap==5.0.2
@@ -229,8 +229,8 @@ torchaudio==2.8.0
 torchdata==0.11.0
 torchvision==0.23.0
 tqdm==4.67.1
-transformers==5.10.1
-transformers==5.10.1
+transformers==5.24.1
+transformers==5.24.1
 triton==3.4.0
 typer==0.16.0
 typing-inspection==0.4.2
@@ -239,7 +239,7 @@ tzdata==2025.2
 urllib3==2.8.0
 uvicorn==0.34.3
 uvloop==0.21.0
-virtualenv==21.14.13
+virtualenv==21.15.14
 vllm==0.28.0
 wandb==0.20.1
 watchfiles==1.0.5
