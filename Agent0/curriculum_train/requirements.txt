@@ -162,8 +162,8 @@ pytz==2025.2
 PyYAML==6.0.2
 pyzmq==26.4.0
 qwen-vl-utils==0.0.11
-ray==2.56.0
-ray==2.56.0
+ray==2.57.0
+ray==2.57.0
 referencing==0.36.2
 regex==2024.11.6
 requests==2.33.0
@@ -194,8 +194,8 @@ torchaudio==2.7.0
 torchdata==0.11.0
 torchvision==0.22.0
 tqdm==4.67.1
-transformers==5.24.1
-transformers==5.24.1
+transformers==5.27.1
+transformers==5.27.1
 triton==3.3.0
 typer==0.16.0
 typing-inspection==0.4.1
