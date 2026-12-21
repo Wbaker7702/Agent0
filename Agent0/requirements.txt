@@ -36,7 +36,7 @@ datasets==5.2.0
 defusedxml==0.7.1
 depyf==0.19.0
 dill==0.3.8
-diskcache==5.6.3
+diskcache==5.6.4
 distlib==0.3.9
 distro==1.9.0
 dnspython==2.9.2
@@ -188,8 +188,8 @@ pytz==2025.2
 PyYAML==6.0.2
 pyzmq==26.4.0
 qwen-vl-utils==0.0.14
-ray==2.57.0
-ray==2.57.0
+ray==2.61.0
+ray==2.61.0
 referencing==0.36.2
 regex==2024.11.6
 requests==2.33.0
